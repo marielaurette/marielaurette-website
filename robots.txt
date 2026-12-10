@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://marielaurette.github.io/marielaurette-website/sitemap.xml
